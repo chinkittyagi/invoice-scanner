@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "invoice@123"
+  },
+  "server": {
+    "port": 3000
+  },
+  "claude": {
+    "model": "claude-sonnet-4-20250514",
+    "max_tokens": 2048
+  },
+  "upload": {
+    "max_size_mb": 1,
+    "allowed_types": ["image/jpeg", "image/png", "image/webp"]
+  }
+}

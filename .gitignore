@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log
+*.log
+
+# Backend
+backend/db/*.db
+backend/db/*.db-journal
+backend/db/*.db-wal
+backend/uploads/
+backend/server.log
+
+# Android
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+android-app/*.iml
+android-app/app/*.iml
+android-app/captures/
+android-app/.externalNativeBuild/
+android-app/.cxx/
+
+# APK (optional — include if you want to share builds)
+# *.apk
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets
+*.env
+.env.local
+config.local.json

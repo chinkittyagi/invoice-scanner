@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Invoice Scanner</string>
+    <string name="capture_invoice">Capture Invoice</string>
+    <string name="upload_from_gallery">Upload from Gallery</string>
+    <string name="submit">Submit Invoice</string>
+    <string name="processing">Processing invoice&#8230;</string>
+    <string name="preview_label">Invoice Preview</string>
+    <string name="no_image">No image selected</string>
+    <string name="result_title">Invoice Result</string>
+    <string name="scan_another">Scan Another Invoice</string>
+</resources>

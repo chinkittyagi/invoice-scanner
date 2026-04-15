@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4361EE</color>
+    <color name="primary_dark">#3A56D4</color>
+    <color name="secondary">#2EC4B6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1A2E</color>
+    <color name="gray_light">#F0F2F5</color>
+    <color name="gray_text">#888888</color>
+    <color name="credit_bg">#D4F5F0</color>
+    <color name="credit_text">#0E8C7A</color>
+    <color name="debit_bg">#FDE2E4</color>
+    <color name="debit_text">#C1121F</color>
+    <color name="error_red">#E63946</color>
+</resources>
